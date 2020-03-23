@@ -1,4 +1,3 @@
-# ID OBJECT DEFINITION
 
 ## OBJECTIVE OF THE ACT
 * To provide a foundational ID as a  valid proof of identity for accessing the services provided by the institute.
